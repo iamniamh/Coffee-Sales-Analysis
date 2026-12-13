@@ -1,5 +1,5 @@
 # Coffee-Sales-Analysis
-Project using solely Microsoft Excel to combine data from multiple tables and create and interactive dashboard.
+Project using solely Microsoft Excel to combine data from multiple tables and create an interactive dashboard.
 Combined the data to give information on 1000 sales records.
 
 Excel features used include:
